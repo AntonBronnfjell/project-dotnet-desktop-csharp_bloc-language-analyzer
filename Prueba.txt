@@ -1,0 +1,30 @@
+Int hola = 30 + 10 ;
+Int Num1 = 3,0 ;
+Int Num2 = 24 ;
+Int Resultado = 0 ;
+Bool var = true ;
+BOOL var2 =false ;
+Double num3 = 0 ;
+Double num4 = 20 ;
+Double Resukt = fdd ;
+{
+String Saludo = 'Hola' ;
+String result ;
+}
+Resultado = num1 + num2 ;
+Show ( resultado ) ;
+
+Resultado2 = num3 - num4 ;
+Show ( resultado ) ;
+
+Resultado3 = num1 * num2 ;
+Show ( resultado ) ;
+
+Resultado = num1 / num2 ;
+Show ( resultado ) ;
+
+
+
+
+
+
